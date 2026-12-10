@@ -1,0 +1,27 @@
+# OS and mobile/text editor temporary files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# Local environment & secret files (keep API keys out of Git)
+.env
+.env.*
+!.env.example
+config.local.js
+secrets.json
+
+# IDE / editor folders
+.vscode/
+.idea/
+
+# Optional build or dependency folders (if you expand beyond index.html later)
+node_modules/
+dist/
+build/
+.cache/
